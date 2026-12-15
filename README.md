@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# ⌚ WristMart: Smartwatch E-Commerce App
+# WristMart: Smartwatch E-Commerce App
 
 ### A clean, cross-platform shopping experience built for the smartwatch generation.
 
@@ -23,7 +23,7 @@
 
 ## Why Shoppers (and Clients) Love This
 
-- ⌚ **Rich Product Browsing**: High-quality visuals, 360° views, and detailed specs
+- **Rich Product Browsing**: High-quality visuals, 360° views, and detailed specs
 - **AR Try-On Preview**: See how a smartwatch looks on the wrist before buying
 - **Wishlist & Favorites**: Save products to revisit and purchase later
 - **Smooth, Fast Checkout**: Minimal steps from cart to confirmed order
