@@ -92,4 +92,4 @@ I help founders and businesses turn complex ideas into smooth, scalable digital 
 
 > Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
 
-.......
+
